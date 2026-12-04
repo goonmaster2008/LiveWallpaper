@@ -200,3 +200,14 @@ _old\                         alte Duplikate und frühere Setup-Versuche (nicht 
   Payload und jeden Installationsschritt.
 * **Restlos entfernen:** `LiveWallpaper_Setup.exe /U`, danach den Ordner
   `%LOCALAPPDATA%\LiveWallpaper` löschen (falls eine Datei noch gesperrt war).
+
+---
+
+## 9. Lizenz
+
+Der Quellcode dieses Projekts steht unter der **MIT-Lizenz** – siehe
+[`LICENSE`](LICENSE).
+
+Davon ausgenommen ist die mitgelieferte `installer/7zSD.sfx`: Sie ist das
+SFX-Modul aus [7-Zip](https://www.7-zip.org/) und unterliegt dessen
+**LGPL**-Lizenz.
