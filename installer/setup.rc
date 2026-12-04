@@ -1,0 +1,44 @@
+#include <windows.h>
+
+#define IDD_SETUP          100
+#define IDC_TITLE          101
+#define IDC_SUBTITLE       102
+#define IDC_PAGE_TEXT      103
+#define IDC_OS_INFO        104
+#define IDC_PATH_LABEL     105
+#define IDC_PATH_EDIT      106
+#define IDC_BROWSE         107
+#define IDC_CHK_AUTOSTART  108
+#define IDC_CHK_CONTEXT    109
+#define IDC_CHK_START      110
+#define IDC_STATUS         111
+#define IDC_PROGRESS       112
+#define IDC_BACK           113
+#define IDC_NEXT           114
+#define IDC_CANCEL         115
+
+IDD_SETUP DIALOGEX 0, 0, 430, 292
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Live Wallpaper Engine - Setup"
+FONT 9, "Segoe UI", 0, 0, 0x0
+BEGIN
+    LTEXT           "", IDC_TITLE,       14, 12, 400, 20
+    LTEXT           "", IDC_SUBTITLE,    14, 34, 400, 16
+    LTEXT           "", IDC_PAGE_TEXT,   14, 62, 400, 94
+    LTEXT           "", IDC_OS_INFO,     14, 162, 400, 30
+
+    LTEXT           "Installationsordner:", IDC_PATH_LABEL, 14, 66, 160, 12
+    EDITTEXT        IDC_PATH_EDIT, 14, 84, 300, 14, ES_AUTOHSCROLL
+    PUSHBUTTON      "Durchsuchen...", IDC_BROWSE, 322, 82, 94, 16
+
+    AUTOCHECKBOX    "Beim Anmelden automatisch starten", IDC_CHK_AUTOSTART, 14, 112, 400, 12
+    AUTOCHECKBOX    "Kontextmen\374 f\374r Videodateien", IDC_CHK_CONTEXT, 14, 132, 400, 12
+    AUTOCHECKBOX    "Engine nach der Installation starten", IDC_CHK_START, 14, 152, 400, 12
+
+    LTEXT           "", IDC_STATUS, 14, 84, 400, 28
+    CONTROL         "", IDC_PROGRESS, "msctls_progress32", PBS_SMOOTH | WS_BORDER, 14, 124, 400, 14
+
+    PUSHBUTTON      "Abbrechen", IDC_CANCEL, 130, 262, 90, 16
+    PUSHBUTTON      "Zur\374ck",   IDC_BACK,   230, 262, 90, 16
+    DEFPUSHBUTTON   "Weiter >",   IDC_NEXT,   330, 262, 90, 16
+END

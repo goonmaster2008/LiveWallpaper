@@ -1,0 +1,11 @@
+# Build-Artefakte und lokale Laufzeitdaten
+cache/
+_old/
+*.log
+handoff.txt
+
+# Build-Output (lokal erzeugt, nicht Teil des Repos)
+build/
+*.o
+*.obj
+*.res
